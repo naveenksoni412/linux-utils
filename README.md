@@ -25,6 +25,7 @@ These are by far the most stable, fast, modern desktops.
 * cameractrls (this controls resolution/crop/zoom of camera feeds - nice)
 * install ssh,gitea for obsidian+git setup - follow hailthealmighty guide
 * for [nginx-setup](nginx-setup.md)
+* dns/hairpin fix - works from all devices - [natloopfix](natloop-hairpin-dns.md)
 * Any issues with citrix + external Camera ---> this is citrix version issue, the following combination works:
 *     Citrix (https://www.citrix.com/downloads/workspace-app/legacy-workspace-app-for-linux/workspace-app-for-linux-2604.html)  THE VERSION JUST AFTER THAT BROKE SOMETHING
 *     And make sure that ZOOM VDI matches the version of ZOOM in NDS -- and VDI tab in zoom settings from within NDS shows the version and connection status.
