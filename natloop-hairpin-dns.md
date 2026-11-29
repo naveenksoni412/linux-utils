@@ -51,11 +51,15 @@ bash
 sudo nano /etc/dnsmasq.d/local-app.conf
 
 Contents:
-ini
-
+# Local application
 address=/hailthealmighty.dedyn.io/10.147.57.218
 
-This tells dnsmasq to resolve your domain to your Linux laptop's private Wi-Fi IP.
+# External DNS resolver
+server=1.1.1.1
+
+
+
+This tells dnsmasq to resolve your domain to your Linux laptop's private Wi-Fi IP.  and others to external/internet.
 
 Restarted dnsmasq:
 bash
@@ -100,6 +104,9 @@ sudo nmcli connection down "YOUR_WIFI_NAME"
 sudo nmcli connection up "YOUR_WIFI_NAME"
 
 Now Linux itself also uses dnsmasq.
+
+you can check in network config of attinternet  it should just have 127.0.0.1 as the dns server.
+
 4. What we configured on iPhone
 
 On iPhone:
